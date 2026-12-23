@@ -34,13 +34,6 @@ I'm a passionate B.Tech(CSE) student constantly exploring the vast world of tech
 
 ---
 
-### 🏆 GitHub Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=biswajitsahoo897&theme=radical&row=1&column=6" />
-</p>
-
-
 
 <h2 >📈 Profile Visitors</h2>
 
